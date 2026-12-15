@@ -1,0 +1,30 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local data / editor / tooling
+*.db
+*.db-shm
+*.db-wal
+.vscode/
+.claude/
+.DS_Store
+.streamlit/secrets.toml
+
+# runtime output
+logs/
+*.log
+
+# vector stores & data dumps
+chroma_db/
+faiss_index/
+data/
